@@ -8,6 +8,7 @@ permalink: /panes-venezolanos/ciabatta/
 categories: pan tipo barra heredados
 region: Sistema de la Costa  
 tipo: heredados
+orden:
 keywords:  ciabatta, ciabatta origen, ciabatta venezolana historia, historia de la ciabatta, ciabatta venezolana, receta de ciabatta, pan ciabatta receta original, origen del pan ciabatta, pan ciabatta receta, receta pan ciabatta, receta de ciabatta venezolana, pan ciabatta, cuanto pesa una ciabatta, receta pan ciabatta venezolana, pan ciabatta venezuela, pan ciabatta en barra, como hacer ciabatta, ciabatta grande, receta de ciabatta, panes ciabatta, pan ciabatta historia, como hacer, ciabatta venezolana, ciabatta venezolana, pan ciabatta casero, como hacer pan ciabatta casero, pan ciabatta en venezuela, pan ciabatta relleno, ciabatta pan, pan ciabatta
 featured_image: '/images/panes/ciabatta/ciabatta_001.jpg'
 formula_name: "ciabatta"

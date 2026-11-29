@@ -36,19 +36,18 @@ Aprende a preparar el pan más querido de la Navidad venezolana, sin salir de ca
 
 - ✅ 18 Videos paso a paso en Instagram para seguir a tu ritmo, desde cualquier parte del mundo.
 - ✅ Explicaciones detalladas de cada etapa: masa, relleno, enrollado, barnizado, horneado y enfriamiento.
-- ✅ PDF descargable con la receta + una guía de trucos y astucias, que recibirás directamente por correo electrónico una vez hayamos verificado tu pago.
+- ✅ Documento descargable con la receta + una guía de trucos y astucias, que recibirás directamente por correo electrónico una vez hayamos verificado tu pago.
 - ✅ Acceso de por vida al contenido del curso en Instagram.
 - ✅ Soporte personalizado: podrás contactarme directamente por WhatsApp para resolver tus dudas o recibir orientación durante tu proceso. 
 
-## Bonus especial
-
-- ✅ Incluye acceso directo al material descargable, enviado por correo electrónico, incluyendo la receta del pan, el procedimiento paso a paso, proporciones y recomendaciones para lograr siempre un pan perfecto.
 
 ## Acerca del Instructor
 Este curso es dictado por [Jesús Méndez](https://1painalafois-school.square.site/about), panadero formado en el Grupo Académico Panadero y Pastelero de Venezuela (GAPP) y creador del proyecto “Panes Venezolanos”.
 
+A través de sus cursos y publicaciones, Jesús busca acercar los sabores de Venezuela a todos aquellos que desean mantener vivas sus tradiciones y aprender a elaborar nuestros panes en casa.
+
 ## Inscripción
 
-Si este pan forma parte de tu historia,este curso puede acompañarte a hacerlo tuyo.
+Si este pan forma parte de tu historia, este curso puede acompañarte a hacerlo tuyo.
 
 👉 [Quiero inscribirme](https://1painalafois-school.square.site/product/-curso-en-l-nea-pan-de-jam-n-en-casa-/N4TGIU6YYVA6B4OXIQGKOMFW?cs=true)
