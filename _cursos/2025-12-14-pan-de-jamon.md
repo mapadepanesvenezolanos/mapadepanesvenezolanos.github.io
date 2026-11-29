@@ -12,7 +12,7 @@ tags:
   - navidad
 ---
 
-# Curso en línea Pan de jamón en casa
+# Curso en línea - Pan de jamón en casa
 
 *Un pan que se comparte, se espera y se recuerda.*
 
@@ -42,7 +42,7 @@ Aprende a preparar el pan más querido de la Navidad venezolana, sin salir de ca
 
 
 ## Acerca del Instructor
-Este curso es dictado por [Jesús Méndez](https://1painalafois-school.square.site/about), panadero formado en el Grupo Académico Panadero y Pastelero de Venezuela (GAPP) y creador del proyecto “Panes Venezolanos”.
+Este curso es dictado por [Jesús Méndez](https://1painalafois-school.square.site/acerca), panadero formado en el Grupo Académico Panadero y Pastelero de Venezuela (GAPP) y creador del proyecto “Panes Venezolanos”.
 
 A través de sus cursos y publicaciones, Jesús busca acercar los sabores de Venezuela a todos aquellos que desean mantener vivas sus tradiciones y aprender a elaborar nuestros panes en casa.
 

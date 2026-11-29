@@ -12,7 +12,7 @@ tags:
   - navidad
 ---
 
-# Curso en línea (Instagram) Rosca de Navidad en Casa
+# Curso en línea - Rosca de Navidad en Casa
 
 *Un pan que reúne historias, tradiciones y sabores alrededor de la mesa.*
 
@@ -46,7 +46,7 @@ Aprende a elaborar este pan tradicional a tu propio ritmo, desde cualquier lugar
 
 ## Acerca del instructor
 
-Este curso es dictado por [Jesús Méndez](https://1painalafois-school.square.site/about), panadero formado en el Grupo Académico Panadero y Pastelero de Venezuela (GAPP) y creador del proyecto **Panes Venezolanos**.
+Este curso es dictado por [Jesús Méndez](https://1painalafois-school.square.site/acerca), panadero formado en el Grupo Académico Panadero y Pastelero de Venezuela (GAPP) y creador del proyecto **Panes Venezolanos**.
 
 A través de sus cursos y publicaciones, Jesús busca acercar los sabores de Venezuela a todos aquellos que desean mantener vivas sus tradiciones y aprender a elaborar nuestros panes en casa.
 
