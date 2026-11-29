@@ -1,5 +1,5 @@
 ---
-title: Curso Instagram Rosca de Navidad
+title: Curso - Rosca de Navidad
 date: 2026-11-29 00:00:00
 description: Aprende a preparar a tu ritmo una maravillosa Rosca de Navidad en casa y comparte el sabor de nuestras tradiciones.
 permalink: /cursos/rosca-navidad/
