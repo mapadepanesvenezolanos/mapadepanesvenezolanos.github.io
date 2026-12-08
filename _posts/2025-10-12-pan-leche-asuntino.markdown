@@ -137,7 +137,7 @@ La idea de la manipulación es igualar la temperatura de toda la masa y sacar lo
 ### Horneado
 
 - Cuando el horno haya alcanzado la temperatura indicada, coloca la bandeja en el medio del horno durante aproximadamente veinte (20) minutos.
-- Verifica el horno asegurándote que tu Pan de Guayaba se hornee de manera uniforme. 
+- Verifica el horno asegurándote que tu Pan de Leche Asuntino se hornee de manera uniforme. 
 - Mueve la bandeja o dale vueltas si hace falta para lograr un horneado uniforme.
 - Saca tu Pan de Leche Asuntino del horno cuando tenga el color dorado de tu gusto.
 
@@ -159,7 +159,7 @@ Este procedimiento ha sido escrito, validado y ajustado a 4 manos por: Alexander
 
 **Advertencia**: Toda esta información se comparte con la ilusión de dar a conocer nuestras preparaciones con un enfoque casero. Este trabajo está en progreso y sabremos agradecer cualquier colaboración para mejorar, completar y/o complementar la información que aquí se presenta.
 
-__Versión 1.2 (2026/06/20)__
+__Versión 1.3 (2026/12/08)__
 
 Este contenido se comparte bajo la licencia [CC-BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es){:target="blank"}, es decir, debes dar crédito a la página panesvenezolanos.com y a no usarlo para propósitos comerciales.
 
